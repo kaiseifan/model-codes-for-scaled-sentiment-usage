@@ -1,0 +1,16 @@
+# Packages imported by the notebooks. Versions are not pinned: the notebooks
+# were run on Google Colab (Python 3.12) in June-July 2026 with the versions
+# Colab provided at the time.
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+torch
+transformers
+datasets
+huggingface_hub
+sentence-transformers
+umap-learn
+accelerate
+bitsandbytes

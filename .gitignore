@@ -1,0 +1,15 @@
+# Data and labels (contain Reddit post text; not for release)
+*.csv
+*.npy
+
+# Model checkpoints written by the notebooks
+model_stage1/
+model_stage2/
+model_nli_fewshot/
+
+# Figures saved by the notebooks
+*.png
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
